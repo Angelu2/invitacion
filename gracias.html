@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🎉 ¡Gracias por confirmar! 🎉</title>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    overflow: hidden;
+  }
+  .container {
+    background: rgba(255,255,255,0.8);
+    padding: 40px 60px;
+    border-radius: 25px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    max-width: 500px;
+    animation: pop 1s ease;
+  }
+  h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: 2.5em;
+    color: #ff6f91;
+    margin-bottom: 10px;
+  }
+  p {
+    font-size: 1.2em;
+    color: #555;
+  }
+  .btn {
+    margin-top: 20px;
+    background-color:#ff6f91;
+    color:white;
+    padding:12px 25px;
+    border-radius:25px;
+    border:none;
+    font-size:1.1em;
+    cursor:pointer;
+    transition:0.3s;
+  }
+  .btn:hover {
+    background-color:#ff9671;
+    transform:scale(1.1);
+  }
+
+  @keyframes pop {
+    0% { transform: scale(0.8); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+  }
+
+  /* Globos flotando */
+  .balloon {
+    width: 50px; height: 70px; border-radius: 50%;
+    position: absolute; bottom: -80px; opacity: 0.8;
+    animation: floatUp 8s infinite ease-in;
+  }
+  .balloon::after {
+    content:''; width:2px; height:40px; background:#555;
+    position:absolute; left:50%; bottom:-40px; transform:translateX(-50%);
+  }
+  @keyframes floatUp {
+    0% {transform:translateY(0);}
+    50% {transform:translateY(-600px);}
+    100% {transform:translateY(0);}
+  }
+  .balloon:nth-child(1){background:#ff6f91;left:10%;animation-duration:7s;}
+  .balloon:nth-child(2){background:#ff9671;left:30%;animation-duration:9s;}
+  .balloon:nth-child(3){background:#ffc75f;left:50%;animation-duration:8s;}
+  .balloon:nth-child(4){background:#9ad3bc;left:70%;animation-duration:10s;}
+  .balloon:nth-child(5){background:#a6c1ee;left:90%;animation-duration:12s;}
+</style>
+</head>
+<body>
+<div class="balloon"></div><div class="balloon"></div><div class="balloon"></div><div class="balloon"></div><div class="balloon"></div>
+
+<div class="container">
+  <h1>¡Gracias por confirmar tu asistencia! 🎉</h1>
+  <p>Nos alegra mucho contar contigo para celebrar los 13 años de Fernanda 💕</p>
+  <p>Nos vemos pronto en el Rancho Los 3 Potrillos 🐴</p>
+</div>
+</body>
+</html>

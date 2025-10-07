@@ -1,0 +1,43 @@
+* { margin:0; padding:0; box-sizing:border-box; scroll-behavior:smooth; }
+body { font-family: 'Roboto', sans-serif; overflow-x:hidden; color:#333; }
+
+section {
+  min-height:100vh; display:flex; justify-content:center; align-items:center;
+  flex-direction:column; text-align:center; position:relative;
+}
+section img {
+  position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; z-index:0; filter: brightness(0.7);
+}
+.container {
+  position:relative; z-index:1;
+  background: rgba(255,255,255,0.8); border-radius:20px; padding:30px; color:#333;
+  max-width:500px;
+}
+h1 { font-family:'Pacifico', cursive; font-size:3em; margin-bottom:10px; color:#ff6f91; }
+h2 { font-family:'Pacifico', cursive; font-size:2em; margin-bottom:20px; color:#ff9671; }
+p { font-size:1.2em; margin-bottom:15px; }
+
+.btn {
+  background-color:#ff6f91; color:white; padding:12px 25px; border-radius:25px; border:none;
+  font-size:1.1em; cursor:pointer; margin-top:15px; transition:0.3s;
+}
+.btn:hover { background-color:#ff9671; transform:scale(1.1); }
+
+input[type="text"] {
+  padding:10px; border-radius:10px; border:1px solid #ccc; width:80%; margin-bottom:10px;
+  font-size:1em; text-align:center;
+}
+
+.firma {
+  margin-top:30px; font-family:'Pacifico', cursive; font-size:1em; color:#ff6f91;
+}
+
+/* Globos animados */
+.balloon { width:50px; height:70px; border-radius:50%; position:absolute; bottom:-80px; opacity:0.8; animation: floatUp 8s infinite ease-in; }
+.balloon::after { content:''; width:2px; height:40px; background:#555; position:absolute; left:50%; bottom:-40px; transform:translateX(-50%); }
+@keyframes floatUp { 0% {transform:translateY(0) rotate(0deg);} 50% {transform:translateY(-600px) rotate(15deg);} 100% {transform:translateY(0) rotate(-15deg);} }
+.balloon:nth-child(1) { background:#ff6f91; left:10%; animation-duration:7s; }
+.balloon:nth-child(2) { background:#ff9671; left:30%; animation-duration:9s; }
+.balloon:nth-child(3) { background:#ffc75f; left:50%; animation-duration:8s; }
+.balloon:nth-child(4) { background:#9ad3bc; left:70%; animation-duration:10s; }
+.balloon:nth-child(5) { background:#a6c1ee; left:90%; animation-duration:12s; }
